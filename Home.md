@@ -12,9 +12,9 @@ What are the requested hardware architecture ? Here is a temporary list :
   including switch chips, I2C decoder, connectors and status LED) letting it to grow depending the needs
 - stereo, of course (twice modules quantity) !
 - I2C protocol to drive the modules
-- each "external loop" or "external pedal/effect" can be inserted or shortcuted in the main loop
-- each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose 
-  where it's inserted (after/before any of another one)
+- each "external loop" or "external pedal/effect" can be inserted or deleted from the main loop
+- each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose the 
+  correct insertion point (after/before any another one)
 - large I2C display to show status and parameters
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 
