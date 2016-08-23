@@ -2,6 +2,8 @@
 
 As I am a little puzzled and despited in the fact I can't have exactly what I need with a commercial and very known Midi Foot Controler, I start my own from scrach.
 
+It will be Open Source and Open Hardware !
+
 But I will re-use my liraries from my previous project and used for my Valves Guitar Preamplifier because I have selected the same "heart" and as I must add the Midi support to my preamp, it's easy to profit to my efforts for it to reproduce the same for a "stand alone" Midi Pedalboard.
 
 What are the requested features ? Here is a temporary list :
@@ -14,7 +16,7 @@ What are the requested features ? Here is a temporary list :
 - each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose 
   where it's inserted (after/before any of another one)
 - large I2C display to show status and parameters
-- "anti-plop" dispositivie (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
+- "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 
 This list will be increased depending ideas...
 
