@@ -4,9 +4,9 @@ As I am a little puzzled and despited in the fact I can't have exactly what I ne
 
 It will be Open Source and Open Hardware !
 
-But I will re-use my liraries from my previous project and used for my Valves Guitar Preamplifier because I have selected the same "heart" and as I must add the Midi support to my preamp, it's easy to profit to my efforts for it to reproduce the same for a "stand alone" Midi Pedalboard.
+But I will re-use my libraries from my previous Open Source project and used for my Valves Guitar Preamplifier because I have selected the same "heart" and as I must add the Midi support to my preamp, it's easy to profit to my efforts for it to reproduce the same for a "stand alone" Midi Pedalboard.
 
-What are the requested features ? Here is a temporary list :
+What are the requested hardware architecture ? Here is a temporary list :
 
 - modular (one small PCBs for each bloc of I/O channel as loops or switches, 
   including switch chips, I2C decoder, connectors and status LED) letting it to grow depending the needs
