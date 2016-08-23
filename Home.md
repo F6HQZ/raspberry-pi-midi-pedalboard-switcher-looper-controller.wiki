@@ -18,7 +18,8 @@ What is the requested hardware architecture ? Here is a temporary list :
 - large I2C display to show status and parameters
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 - few expression pedals inputs
-- splitable pedalboard (one zone for one equipment)
+- splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
+- stompbox mode (separate pedal driving one external effect as on/off or a parameter)
 
 This list will be increased depending ideas...
 
