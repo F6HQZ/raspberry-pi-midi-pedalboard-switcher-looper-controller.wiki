@@ -11,6 +11,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - modular (one small PCBs for each bloc of I/O channel as loops or switches, 
   including switch chips, I2C decoder, connectors and status LED) letting it to grow depending the needs
 - stereo, of course (twice modules quantity) !
+- two main internal loops A/B (for front and effect loop in your AMP or PREAMP) all local external loops for pedals are swapable from A main loop to B main loop and reverse dynamicaly (remote switches on each module)
 - I2C protocol to drive the modules
 - each "external loop" or "external pedal/effect" can be inserted or deleted from the main loop
 - each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose the 
