@@ -1,6 +1,6 @@
 #Welcome to my Raspberry Pi Midi Pedalboard (controller, switcher, looper) project !
 
-As I am a little puzzled and despited in the fact I can't have exactly what I need with a commercial and very known Midi Foot Controler, I start my own from scrach.
+As I am a little puzzled and despited in the fact I can't have exactly what I need with a commercial and very known Midi Foot Controller, I start my own from scrach.
 
 It will be Open Source and Open Hardware !
 
