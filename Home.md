@@ -9,8 +9,8 @@ But I will re-use my libraries from my previous Open Source project and used for
 What is the requested hardware architecture ? Here is a temporary list :
 
 - modular (one small PCBs for each bloc of I/O channel as loops or switches, 
-  including switch chips, I2C decoder, connectors and status LED) letting it to grow depending the needs
-- stereo, of course (twice modules quantity) !
+  including switch chips, I2C decoder, jack connectors and status LED) letting it to grow depending the needs
+- stereo, of course (twice modules quantity, one for each channel left or right, all the same module model, same PCB and components population) !
 - two main internal loops A/B (for front and effect loop in your AMP or PREAMP) all local external loops for pedals are swapable from A main loop to B main loop and reverse dynamicaly (remote switches on each module)
 - I2C protocol to drive the modules
 - each "external loop" or "external pedal/effect" can be inserted or deleted from the main loop
@@ -23,7 +23,8 @@ What is the requested hardware architecture ? Here is a temporary list :
 - stompbox mode (separate pedal driving one external effect as on/off or a parameter)
 
 2016-August-27 :
-This is the first attempt to define a BUS (and its connector) which will receive all the switching modules
+This is the first attempt to define a BUS (and its connector) which will receive all the switching modules.
+Each independant switching module will be able to insert itself anywhere (first, second, third position, etc...) in any main loop A or B after or before any other external pedal(s) loop.
 
 ![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/Switching_modules_BUS_connector.jpg)
 
