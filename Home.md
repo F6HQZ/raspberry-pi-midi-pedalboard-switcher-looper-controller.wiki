@@ -22,6 +22,11 @@ What is the requested hardware architecture ? Here is a temporary list :
 - splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
 - stompbox mode (separate pedal driving one external effect as on/off or a parameter)
 
+2016-August-27 :
+This is the first attempt to define a BUS (and its connector) which will receive all the switching modules
+
+![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/Switching_modules_BUS_connector.jpg)
+
 This list will be increased depending ideas...
 
 You can contact me for any discussion at f6hqz-m@hamwlan.net
