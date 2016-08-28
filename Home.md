@@ -21,6 +21,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - few expression pedals inputs
 - splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
 - stompbox mode (separate pedal driving one external effect as on/off or a parameter)
+- two Midi sets sent for each pedal/trigger depending the LED status (as an ON/OFF toggle switch mode)
 
 2016-August-27 :
 This is the first attempt to define a BUS (and its connector) which will receive all the switching modules.
