@@ -23,6 +23,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - stompbox mode (separate pedal driving one external effect as on/off or a parameter)
 - two Midi sets sent for each pedal/trigger depending the LED status (as an ON/OFF toggle switch mode)
 - analog inputs for analog expression pedals
+- different "banks" for different configurations sets, each with own pedals and midi messages settings
 
 2016-August-27 :
 This is the first attempt to define a BUS (and its connector) which will receive all the switching modules.
