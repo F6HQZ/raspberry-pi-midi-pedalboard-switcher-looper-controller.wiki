@@ -20,7 +20,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 - few expression pedals inputs
 - splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
-- stompbox mode (separate pedal driving one external effect as on/off or a parameter)
+- stompbox mode (separate pedal driving one external effect as on/off "latched" or temporary until released or sending a Midi message)
 - two Midi sets sent for each pedal/trigger depending the LED status (as an ON/OFF toggle switch mode)
 - analog inputs for analog expression pedals
 - different "banks" for different configurations sets, each with own pedals and midi messages settings
