@@ -25,7 +25,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - analog inputs for analog expression pedals
 - different "banks" for different configurations sets, each with own pedals and midi messages settings
 - switches outputs can be forced "on", "off" or "unchanged" depending what the user wants to do
-- must let finish the effect queue sound if muted suddently
+- must let finish the effect sound queue if muted suddently
 
 2016-August-27 :
 This is the first attempt to define a BUS (and its connector) which will receive all the switching modules.
