@@ -23,6 +23,7 @@ What is the requested hardware architecture ? Here is a temporary list :
 - stompbox mode (separate pedal driving one external effect as on/off "latched" or temporary until released or sending a Midi message)
 - two Midi sets sent for each pedal/trigger depending the LED status (as an ON/OFF toggle switch mode)
 - analog inputs for analog expression pedals
+- inputs for external "branded" stompboxes (temporary or permanent switches permit to send Midi messages rather than their simple ON/OFF status)
 - different "banks" for different configurations sets, each with own pedals and midi messages settings
 - switches outputs can be forced "on", "off" or "unchanged" depending what the user wants to do
 - must let finish the effect sound queue if muted suddently
