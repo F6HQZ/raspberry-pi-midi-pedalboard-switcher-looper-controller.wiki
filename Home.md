@@ -30,6 +30,9 @@ What is the requested hardware architecture ? Here is a temporary list :
 - Midi messages filtering (IN and OUT ways)
 - Midi messages translation (IN and OUT ways)
 - songs setlists whith different "status" waypoints (as clear step#1, then crunch step#2, then big disto step#3, etc...)
+- 12 pedal keys (logical switch inputs) minimum for 12 notes sending if needded to pilot a synthetizer or other music notes generator or use it as a keyboard (orgue) feet keyboard for bass range
+
+
 2016-August-27 :
 This is the first attempt to define a BUS (and its connector) which will receive all the switching modules.
 Each independant switching module will be able to insert itself anywhere (first, second, third position, etc...) in any main loop A or B after or before any other external pedal(s) loop. The BUS is expendable by having a longer connector which will be at the module bottom, the first pins must not move or to be reafected to other features/signals for compatibility.
