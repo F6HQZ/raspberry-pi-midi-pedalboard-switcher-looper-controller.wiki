@@ -16,6 +16,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - each "external loop" or "external pedal/effect" can be inserted or deleted from the main loop
 - each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose the 
   correct insertion point (after/before any another one)
+- external loops can be "software wired" in serial or parallel dynamicaly 
 - large I2C display to show status and parameters
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 - few expression pedals inputs
