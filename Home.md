@@ -31,7 +31,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - Midi messages filtering (IN and OUT ways)
 - Midi messages translation (IN and OUT ways)
 - songs setlists whith different "status" waypoints (as clear step#1, then crunch step#2, then big disto step#3, etc...)
-- 12 pedal keys (logical switch inputs) minimum for 12 notes sending if needded to pilot a synthetizer or other music notes generator or use it as a keyboard (orgue) feet keyboard for bass range
+- 16 pedal keys (logical switch inputs) minimum for 12 notes sending if needded to pilot a synthetizer or other music notes generator or use it as a keyboard (orgue) feet keyboard for bass range, and 0 to 9 then 1 to F values input.
 
 
 2016-August-27 :
