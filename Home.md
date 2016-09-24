@@ -40,9 +40,9 @@ Each independant switching module will be able to insert itself anywhere (first,
 
 ![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/Switching_modules_BUS_connector.jpg)
 
-![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/Switching Unit.jpg)
+![switching unit](http://www.hamwlan.net/images/midipedalboard/Switching Unit.jpg)
 
-![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/FOOT SWITCHES UNIT.jpg)
+![remote controler (foot switches)](http://www.hamwlan.net/images/midipedalboard/FOOT SWITCHES UNIT.jpg)
 
 This list will be increased depending ideas...
 
