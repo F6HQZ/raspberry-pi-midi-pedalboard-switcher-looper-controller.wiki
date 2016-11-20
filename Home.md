@@ -17,7 +17,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - each "external loop" or "external pedal/effect" can be moved along the main loop, letting to choose the 
   correct insertion point (after/before any another one)
 - external loops can be "software wired" in serial or parallel dynamicaly 
-- large I2C display to show status and parameters
+- large I2C display to show status, parameters and Songs Titles from a songs setlist
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
 - few expression pedals inputs
 - splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
@@ -32,6 +32,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - Midi messages translation (IN and OUT ways)
 - songs setlists whith different "status" waypoints (as clear step#1, then crunch step#2, then big disto step#3, etc...)
 - 16 pedal keys (logical switch inputs) minimum for 12 notes sending if needded to pilot a synthetizer or other music notes generator or use it as a keyboard (orgue) feet keyboard for bass range, and 0 to 9 then 1 to F values input.
+- 2 triggers for Midi messages : when pushing the pedal button, then when releasing the pedal button (to use the pedalboard as a Midi master keyboard for note duration)
 
 
 2016-August-27 :
