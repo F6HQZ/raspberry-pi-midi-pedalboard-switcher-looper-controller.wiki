@@ -32,6 +32,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - Midi messages translation (IN and OUT ways)
 - songs setlists whith different "status" waypoints (as clear step#1, then crunch step#2, then big disto step#3, etc...)
 - 16 pedal keys (logical switch inputs) minimum for 12 notes sending if needded to pilot a synthetizer or other music notes generator or use it as a keyboard (orgue) feet keyboard for bass range, and 0 to 9 then 1 to F values input.
+- a small display beside each pedal button to edit the text as a label for remember what is switched or Midi sequence
 - 2 triggers for Midi messages : when pushing the pedal button, then when releasing the pedal button (to use the pedalboard as a Midi master keyboard for note duration)
 
 
