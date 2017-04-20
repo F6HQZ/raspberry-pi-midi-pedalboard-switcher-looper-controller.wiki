@@ -37,7 +37,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 
 
 2016-August-27 :
-This is the first attempt to define a BUS (and its connector, may be simple IC's tulipe support for low cost) which will receive all the switching modules.
+This is the first attempt to define a BUS (and its connector, may be a simple DIL tulipe support for Integrated Circuits for low cost) which will receive all the switching modules.
 Each independant switching module will be able to insert itself anywhere (first, second, third position, etc...) in any main loop A or B after or before any other external pedal(s) loop, not only in serial, but also in parallel with any other module. The BUS is expendable by having a longer connector which will be at the module bottom, the first pins must not move or to be reafected to other features/signals for compatibility.
 
 ![midi pedalboard bus](http://www.hamwlan.net/images/midipedalboard/Switching_modules_BUS_connector.jpg)
