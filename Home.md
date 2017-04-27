@@ -19,7 +19,7 @@ What is the requested hardware architecture ? Here is a temporary and evolutive 
 - external loops can be "software wired" in serial or parallel dynamicaly 
 - large I2C display to show status, parameters and Songs Titles from a songs setlist
 - "anti-plop" dispositive (a kind of little drop to avoid some click or "boom" into the audio when a loop is switched
-- few expression pedals inputs
+- few expression pedals inputs. Something independantly activated as "from scenario/memory #1 to scenario/memory #2" as exemple.
 - splitable pedalboard (one zone for one equipment, "or exclusive" select mode)
 - stompbox mode (separate pedal driving one external effect as on/off "latched" or temporary until released or sending a Midi message)
 - two Midi sets sent for each pedal/trigger depending the LED status (as an ON/OFF toggle switch mode)
